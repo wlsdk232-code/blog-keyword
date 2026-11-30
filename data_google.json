@@ -53,6 +53,11 @@
           "checked": "2026-11-29",
           "impressions": 1,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 1,
+          "clicks": 0
         }
       ]
     },
@@ -149,6 +154,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -158,7 +168,7 @@
       "url": "https://blog.designpunch.co.kr/website-redesign-checklist",
       "date": "2026-11-06",
       "keyword": "사이트 리뉴얼",
-      "impressions": 52,
+      "impressions": 53,
       "clicks": 0,
       "history": [
         {
@@ -275,6 +285,11 @@
           "checked": "2026-11-29",
           "impressions": 52,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 53,
+          "clicks": 0
         }
       ]
     },
@@ -287,11 +302,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -436,6 +446,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -445,14 +460,9 @@
       "url": "https://blog.designpunch.co.kr/cafe24-vs-custom-store",
       "date": "2026-10-16",
       "keyword": "쇼핑몰구축",
-      "impressions": 64,
+      "impressions": 65,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 1,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 1,
@@ -597,6 +607,11 @@
           "checked": "2026-11-29",
           "impressions": 64,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 65,
+          "clicks": 0
         }
       ]
     },
@@ -609,11 +624,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -758,6 +768,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -766,15 +781,10 @@
       "title": "우리 홈페이지도 받아야 할까? 웹 취약점 점검 판단 기준 정리",
       "url": "https://blog.designpunch.co.kr/web-vulnerability-scan-need-criteria",
       "date": "2026-08-05",
-      "keyword": "시스템 취약점 스캐닝 견적",
-      "impressions": 40,
+      "keyword": "시스템 취약점 스캐닝 비용",
+      "impressions": 38,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 23,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 26,
@@ -919,6 +929,11 @@
           "checked": "2026-11-29",
           "impressions": 40,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 38,
+          "clicks": 0
         }
       ]
     },
@@ -928,14 +943,9 @@
       "url": "https://blog.designpunch.co.kr/responsive-website-development-cost",
       "date": "2026-07-28",
       "keyword": "반응 형 홈페이지 제작 비용",
-      "impressions": 27,
+      "impressions": 28,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 19,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 18,
@@ -1080,6 +1090,11 @@
           "checked": "2026-11-29",
           "impressions": 27,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 28,
+          "clicks": 0
         }
       ]
     },
@@ -1092,11 +1107,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -1241,6 +1251,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -1250,14 +1265,9 @@
       "url": "https://blog.designpunch.co.kr/landing-page-cost-estimate-guide",
       "date": "2026-07-20",
       "keyword": "랜딩페이지 제작 비용",
-      "impressions": 32,
+      "impressions": 28,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 29,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 29,
@@ -1402,6 +1412,11 @@
           "checked": "2026-11-29",
           "impressions": 32,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 28,
+          "clicks": 0
         }
       ]
     },
@@ -1414,11 +1429,6 @@
       "impressions": 10,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -1561,6 +1571,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 10,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 10,
           "clicks": 0
         }
@@ -1576,11 +1591,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -1722,6 +1732,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 1,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 1,
           "clicks": 0
         }
@@ -1737,11 +1752,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -1883,6 +1893,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 3,
           "clicks": 0
         }
@@ -1898,11 +1913,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 3,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 3,
           "clicks": 0
@@ -2046,6 +2056,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -2058,11 +2073,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -2207,6 +2217,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -2219,11 +2234,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 8,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 6,
@@ -2368,6 +2378,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -2380,11 +2395,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -2529,6 +2539,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -2537,15 +2552,10 @@
       "title": "수출바우처 홈페이지 제작, 수행기관 고르기 전에 확인할 3가지",
       "url": "https://blog.designpunch.co.kr/export-voucher-website-guide",
       "date": "2026-06-08",
-      "keyword": "수출바우처홈페이지제작",
-      "impressions": 65,
+      "keyword": "홈페이지제작수출바우처",
+      "impressions": 62,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 32,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 31,
@@ -2690,6 +2700,11 @@
           "checked": "2026-11-29",
           "impressions": 65,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 62,
+          "clicks": 0
         }
       ]
     },
@@ -2702,11 +2717,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -2851,6 +2861,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -2863,11 +2878,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 39,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 35,
@@ -3012,6 +3022,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -3024,11 +3039,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -3171,6 +3181,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -3186,11 +3201,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 1,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 1,
           "clicks": 0
@@ -3332,6 +3342,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -3347,11 +3362,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -3493,6 +3503,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -3508,11 +3523,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -3654,6 +3664,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -3669,11 +3684,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -3815,6 +3825,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -3830,11 +3845,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 7,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 7,
           "clicks": 0
@@ -3976,6 +3986,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -3991,11 +4006,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -4137,6 +4147,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 4,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 4,
           "clicks": 0
         }
@@ -4152,11 +4167,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -4298,6 +4308,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -4313,11 +4328,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -4459,6 +4469,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -4474,11 +4489,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -4620,6 +4630,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -4635,11 +4650,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -4783,6 +4793,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -4792,14 +4807,9 @@
       "url": "https://blog.designpunch.co.kr/website-maintenance-guidelines",
       "date": "2026-03-08",
       "keyword": "홈페이지 유지보수",
-      "impressions": 228,
+      "impressions": 224,
       "clicks": 1,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 160,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 165,
@@ -4944,6 +4954,11 @@
           "checked": "2026-11-29",
           "impressions": 228,
           "clicks": 1
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 224,
+          "clicks": 1
         }
       ]
     },
@@ -4956,11 +4971,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -5103,6 +5113,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -5118,11 +5133,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -5266,6 +5276,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -5278,11 +5293,6 @@
       "impressions": 27,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 12,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 11,
@@ -5427,6 +5437,11 @@
           "checked": "2026-11-29",
           "impressions": 27,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 27,
+          "clicks": 0
         }
       ]
     },
@@ -5439,11 +5454,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -5586,6 +5596,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -5601,11 +5616,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -5747,6 +5757,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -5762,11 +5777,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -5908,6 +5918,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -5923,11 +5938,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -6069,6 +6079,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -6084,11 +6099,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -6230,6 +6240,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -6245,11 +6260,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 2,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 2,
           "clicks": 0
@@ -6391,6 +6401,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -6406,11 +6421,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -6552,6 +6562,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -6567,11 +6582,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -6713,6 +6723,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -6728,11 +6743,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -6874,6 +6884,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -6889,11 +6904,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -7035,6 +7045,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -7050,11 +7065,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -7196,6 +7206,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -7211,11 +7226,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -7357,6 +7367,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -7372,11 +7387,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -7518,6 +7528,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -7533,11 +7548,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -7679,6 +7689,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -7694,11 +7709,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -7840,6 +7850,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -7855,11 +7870,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -8001,6 +8011,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8016,11 +8031,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -8162,6 +8172,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8177,11 +8192,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 1,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 1,
           "clicks": 0
@@ -8323,6 +8333,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8338,11 +8353,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -8484,6 +8494,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8499,11 +8514,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -8645,6 +8655,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8660,11 +8675,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -8806,6 +8816,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8821,11 +8836,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -8967,6 +8977,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -8982,11 +8997,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -9128,6 +9138,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -9143,11 +9158,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -9289,6 +9299,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -9304,11 +9319,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -9450,6 +9460,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -9465,11 +9480,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -9611,6 +9621,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -9626,11 +9641,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -9772,6 +9782,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -9787,11 +9802,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -9933,6 +9943,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -9948,11 +9963,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -10094,6 +10104,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -10109,11 +10124,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -10255,6 +10265,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -10270,11 +10285,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -10416,6 +10426,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -10431,11 +10446,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -10577,6 +10587,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -10592,11 +10607,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -10738,6 +10748,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -10753,11 +10768,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -10899,6 +10909,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -10914,11 +10929,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -11060,6 +11070,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -11075,11 +11090,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -11221,6 +11231,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -11236,11 +11251,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -11382,6 +11392,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -11397,11 +11412,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -11543,6 +11553,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -11558,11 +11573,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -11704,6 +11714,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -11719,11 +11734,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -11865,6 +11875,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -11880,11 +11895,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -12026,6 +12036,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12041,11 +12056,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -12187,6 +12197,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12202,11 +12217,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -12348,6 +12358,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12363,11 +12378,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -12509,6 +12519,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12524,11 +12539,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -12670,6 +12680,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12685,11 +12700,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -12831,6 +12841,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12852,6 +12867,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12878,6 +12898,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -12944,6 +12969,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13017,6 +13047,11 @@
           "checked": "2026-11-29",
           "impressions": 2,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 2,
+          "clicks": 0
         }
       ]
     },
@@ -13029,11 +13064,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -13176,6 +13206,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13191,11 +13226,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -13337,6 +13367,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13352,11 +13387,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -13498,6 +13528,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13513,11 +13548,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -13659,6 +13689,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13674,11 +13709,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -13820,6 +13850,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13835,11 +13870,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -13981,6 +14011,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -13996,11 +14031,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -14142,6 +14172,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -14157,11 +14192,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -14303,6 +14333,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -14318,11 +14353,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -14464,6 +14494,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -14479,11 +14514,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -14625,6 +14655,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -14640,11 +14675,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -14786,6 +14816,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -14796,15 +14831,10 @@
       "title": "병원·의원 홈페이지 제작, 이것부터 확인하세요",
       "url": "https://designpunch.tistory.com/entry/%EB%B3%91%EC%9B%90%C2%B7%EC%9D%98%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%9D%B4%EA%B2%83%EB%B6%80%ED%84%B0-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94",
       "date": "2026-07-28",
-      "keyword": "의료기관 홈페이지 구축",
-      "impressions": 1,
+      "keyword": "",
+      "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 3,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 3,
@@ -14948,6 +14978,11 @@
         {
           "checked": "2026-11-29",
           "impressions": 1,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
           "clicks": 0
         }
       ]
@@ -14962,11 +14997,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -15108,6 +15138,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -15123,11 +15158,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -15269,6 +15299,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -15284,11 +15319,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -15430,6 +15460,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -15445,11 +15480,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -15591,6 +15621,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -15606,11 +15641,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -15752,6 +15782,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -15767,11 +15802,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -15913,6 +15943,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -15928,11 +15963,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -16074,6 +16104,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -16089,11 +16124,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -16235,6 +16265,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 1,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 1,
           "clicks": 0
         }
@@ -16250,11 +16285,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -16396,6 +16426,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -16411,11 +16446,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -16557,6 +16587,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -16572,11 +16607,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -16718,6 +16748,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -16733,11 +16768,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -16879,6 +16909,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -16894,11 +16929,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -17040,6 +17070,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 2,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 2,
           "clicks": 0
         }
@@ -17055,11 +17090,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -17201,6 +17231,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -17216,11 +17251,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -17362,6 +17392,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -17377,11 +17412,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -17523,6 +17553,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -17538,11 +17573,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 1,
           "clicks": 0
@@ -17686,6 +17716,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -17698,11 +17733,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 36,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 29,
@@ -17847,6 +17877,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -17859,11 +17894,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -18006,6 +18036,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -18021,11 +18056,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 25,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 25,
           "clicks": 0
@@ -18167,6 +18197,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 23,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 23,
           "clicks": 0
         }
@@ -18182,11 +18217,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -18328,6 +18358,11 @@
         },
         {
           "checked": "2026-11-29",
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
           "impressions": 0,
           "clicks": 0
         }
@@ -18343,11 +18378,6 @@
       "clicks": 0,
       "history": [
         {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
           "checked": "2026-11-01",
           "impressions": 0,
           "clicks": 0
@@ -18491,6 +18521,11 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -18503,11 +18538,6 @@
       "impressions": 1,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -18652,6 +18682,11 @@
           "checked": "2026-11-29",
           "impressions": 1,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 1,
+          "clicks": 0
         }
       ]
     },
@@ -18664,11 +18699,6 @@
       "impressions": 0,
       "clicks": 0,
       "history": [
-        {
-          "checked": "2026-10-31",
-          "impressions": 0,
-          "clicks": 0
-        },
         {
           "checked": "2026-11-01",
           "impressions": 0,
@@ -18813,34 +18843,16 @@
           "checked": "2026-11-29",
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "checked": "2026-11-30",
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     }
   },
   "snapshots": [
-    {
-      "checked": "2026-09-01",
-      "overall": {
-        "total": 110,
-        "exposed": 11,
-        "impressions": 273,
-        "clicks": 0
-      },
-      "blogs": {
-        "인블로그": {
-          "total": 75,
-          "exposed": 7,
-          "impressions": 234,
-          "clicks": 0
-        },
-        "티스토리": {
-          "total": 35,
-          "exposed": 4,
-          "impressions": 39,
-          "clicks": 0
-        }
-      }
-    },
     {
       "checked": "2026-09-02",
       "overall": {
@@ -20884,6 +20896,29 @@
           "total": 40,
           "exposed": 6,
           "impressions": 30,
+          "clicks": 0
+        }
+      }
+    },
+    {
+      "checked": "2026-11-30",
+      "overall": {
+        "total": 121,
+        "exposed": 18,
+        "impressions": 573,
+        "clicks": 1
+      },
+      "blogs": {
+        "인블로그": {
+          "total": 81,
+          "exposed": 13,
+          "impressions": 544,
+          "clicks": 1
+        },
+        "티스토리": {
+          "total": 40,
+          "exposed": 5,
+          "impressions": 29,
           "clicks": 0
         }
       }
