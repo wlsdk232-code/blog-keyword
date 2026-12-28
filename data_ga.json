@@ -27,6 +27,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -115,6 +120,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -240,6 +250,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 3,
+          "users": 3
+        },
+        {
+          "checked": "2026-12-28",
           "views": 3,
           "users": 3
         }
@@ -435,6 +450,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -670,6 +690,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -935,6 +960,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -1240,6 +1270,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -1610,6 +1645,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -2062,6 +2102,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -2070,14 +2115,9 @@
       "title": "우리 홈페이지도 받아야 할까? 웹 취약점 점검 판단 기준 정리",
       "url": "https://blog.designpunch.co.kr/web-vulnerability-scan-need-criteria",
       "date": "2026-08-05",
-      "views": 1,
-      "users": 1,
+      "views": 2,
+      "users": 2,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -2522,6 +2562,11 @@
           "checked": "2026-12-27",
           "views": 1,
           "users": 1
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 2,
+          "users": 2
         }
       ]
     },
@@ -2534,11 +2579,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -2980,6 +3020,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -2994,11 +3039,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -3440,6 +3480,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -3454,11 +3499,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -3900,6 +3940,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -3914,11 +3959,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -4360,6 +4400,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -4374,11 +4419,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -4820,6 +4860,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -4834,11 +4879,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 3,
-          "users": 3
-        },
-        {
           "checked": "2026-09-30",
           "views": 3,
           "users": 3
@@ -5280,6 +5320,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -5294,11 +5339,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -5740,6 +5780,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -5754,11 +5799,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -6200,6 +6240,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -6214,11 +6259,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -6660,6 +6700,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -6670,14 +6715,9 @@
       "title": "맞춤형 학원 홈페이지 제작 사례 셜리영어학원",
       "url": "https://blog.designpunch.co.kr/surelyenglish",
       "date": "2026-06-10",
-      "views": 0,
-      "users": 0,
+      "views": 1,
+      "users": 1,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -7122,6 +7162,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 1,
+          "users": 1
         }
       ]
     },
@@ -7134,11 +7179,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 11,
-          "users": 5
-        },
-        {
           "checked": "2026-09-30",
           "views": 6,
           "users": 4
@@ -7580,6 +7620,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -7594,11 +7639,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -8040,6 +8080,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -8054,11 +8099,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -8500,6 +8540,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -8510,14 +8555,9 @@
       "title": "다국어 회사 홈페이지 제작 사례 블루엘",
       "url": "https://blog.designpunch.co.kr/bluel",
       "date": "2026-04-29",
-      "views": 0,
-      "users": 0,
+      "views": 1,
+      "users": 1,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -8962,6 +9002,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 1,
+          "users": 1
         }
       ]
     },
@@ -8974,11 +9019,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -9420,6 +9460,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -9434,11 +9479,6 @@
       "users": 5,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -9880,6 +9920,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 7,
+          "users": 5
+        },
+        {
+          "checked": "2026-12-28",
           "views": 7,
           "users": 5
         }
@@ -9894,11 +9939,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -10340,6 +10380,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -10354,11 +10399,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -10800,6 +10840,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -10814,11 +10859,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -11260,6 +11300,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -11274,11 +11319,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 4,
-          "users": 3
-        },
-        {
           "checked": "2026-09-30",
           "views": 4,
           "users": 3
@@ -11720,6 +11760,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -11730,14 +11775,9 @@
       "title": "병원 홈페이 제작 사례 더바른치과의원 랜딩페이지",
       "url": "https://blog.designpunch.co.kr/thebareundental",
       "date": "2026-04-05",
-      "views": 0,
-      "users": 0,
+      "views": 1,
+      "users": 1,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
         {
           "checked": "2026-09-30",
           "views": 1,
@@ -12182,6 +12222,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 1,
+          "users": 1
         }
       ]
     },
@@ -12190,14 +12235,9 @@
       "title": "의료기기 제조업 영문 홈페이지 제작 사례 테바코리아",
       "url": "https://blog.designpunch.co.kr/tebahkorea",
       "date": "2026-04-04",
-      "views": 2,
-      "users": 2,
+      "views": 3,
+      "users": 3,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -12642,6 +12682,11 @@
           "checked": "2026-12-27",
           "views": 2,
           "users": 2
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 3,
+          "users": 3
         }
       ]
     },
@@ -12654,11 +12699,6 @@
       "users": 3,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 2,
-          "users": 2
-        },
-        {
           "checked": "2026-09-30",
           "views": 2,
           "users": 2
@@ -13100,6 +13140,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 3,
+          "users": 3
+        },
+        {
+          "checked": "2026-12-28",
           "views": 3,
           "users": 3
         }
@@ -13114,11 +13159,6 @@
       "users": 3,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -13560,6 +13600,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 3,
+          "users": 3
+        },
+        {
+          "checked": "2026-12-28",
           "views": 3,
           "users": 3
         }
@@ -13574,11 +13619,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -14020,6 +14060,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -14034,11 +14079,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -14480,6 +14520,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -14494,11 +14539,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -14940,6 +14980,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -14954,11 +14999,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -15400,6 +15440,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -15414,11 +15459,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -15860,6 +15900,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -15874,11 +15919,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -16320,6 +16360,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -16334,11 +16379,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -16780,6 +16820,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -16794,11 +16839,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -17240,6 +17280,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -17250,14 +17295,9 @@
       "title": "치과홈페이지제작 사례 미플란트치과 랜딩페이지",
       "url": "https://blog.designpunch.co.kr/miplant-dentistry",
       "date": "2025-05-25",
-      "views": 1,
-      "users": 1,
+      "views": 2,
+      "users": 2,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -17702,6 +17742,11 @@
           "checked": "2026-12-27",
           "views": 1,
           "users": 1
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 2,
+          "users": 2
         }
       ]
     },
@@ -17714,11 +17759,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -18160,6 +18200,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -18174,11 +18219,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -18620,6 +18660,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -18634,11 +18679,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -19080,6 +19120,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -19094,11 +19139,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -19540,6 +19580,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -19554,11 +19599,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -20000,6 +20040,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -20014,11 +20059,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -20460,6 +20500,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -20474,11 +20519,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -20920,6 +20960,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -20934,11 +20979,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -21380,6 +21420,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -21394,11 +21439,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -21840,6 +21880,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -21854,11 +21899,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -22300,6 +22340,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -22314,11 +22359,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -22760,6 +22800,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -22774,11 +22819,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -23220,6 +23260,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -23234,11 +23279,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -23680,6 +23720,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -23694,11 +23739,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -24140,6 +24180,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -24154,11 +24199,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-09-30",
           "views": 1,
           "users": 1
@@ -24600,6 +24640,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -24614,11 +24659,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -25060,6 +25100,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -25074,11 +25119,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -25520,6 +25560,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -25534,11 +25579,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -25980,6 +26020,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -25994,11 +26039,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -26440,6 +26480,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -26454,11 +26499,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -26900,6 +26940,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -26914,11 +26959,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -27360,6 +27400,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -27374,11 +27419,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -27820,6 +27860,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -27834,11 +27879,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -28280,6 +28320,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -28294,11 +28339,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -28740,6 +28780,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-28",
           "views": 2,
           "users": 2
         }
@@ -28754,11 +28799,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -29200,6 +29240,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -29214,11 +29259,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -29660,6 +29700,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -29674,11 +29719,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -30120,6 +30160,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -30134,11 +30179,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -30580,6 +30620,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -30594,11 +30639,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -31040,6 +31080,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -31054,11 +31099,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -31500,6 +31540,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -31514,11 +31559,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -31960,6 +32000,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -31970,14 +32015,9 @@
       "title": "채용 홈페이지 제작 사례 한국방송통신전파진흥원",
       "url": "https://blog.designpunch.co.kr/kcarecruit",
       "date": "2023-12-10",
-      "views": 0,
-      "users": 0,
+      "views": 1,
+      "users": 1,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -32422,6 +32462,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 1,
+          "users": 1
         }
       ]
     },
@@ -32434,11 +32479,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -32880,6 +32920,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -32894,11 +32939,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -33340,6 +33380,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-28",
           "views": 0,
           "users": 0
         }
@@ -33354,11 +33399,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -33800,6 +33840,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -33810,14 +33855,9 @@
       "title": "이사 홈페이지 제작 사례 원페이지 구조로 완성한 이사업체 홈페이지",
       "url": "https://blog.designpunch.co.kr/best24mall",
       "date": "2021-12-12",
-      "views": 0,
-      "users": 0,
+      "views": 1,
+      "users": 1,
       "history": [
-        {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-09-30",
           "views": 0,
@@ -34262,6 +34302,11 @@
           "checked": "2026-12-27",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 1,
+          "users": 1
         }
       ]
     },
@@ -34274,11 +34319,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -34720,6 +34760,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -34734,11 +34779,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -35180,6 +35220,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -35194,11 +35239,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -35640,6 +35680,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -35654,11 +35699,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -36100,6 +36140,11 @@
         },
         {
           "checked": "2026-12-27",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-28",
           "views": 1,
           "users": 1
         }
@@ -36114,11 +36159,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-09-29",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-09-30",
           "views": 0,
           "users": 0
@@ -36562,34 +36602,646 @@
           "checked": "2026-12-27",
           "views": 2,
           "users": 2
+        },
+        {
+          "checked": "2026-12-28",
+          "views": 2,
+          "users": 2
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%94%84%EB%9E%9C%EC%B0%A8%EC%9D%B4%EC%A6%88-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%A9%94%EB%89%B4-%EC%82%AC%EC%A7%84%EB%A7%8C-%EC%98%AC%EB%A0%B8%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "프랜차이즈 홈페이지 제작, 메뉴 사진만 올렸다고 끝이 아닙니다",
+      "url": "https://designpunch.tistory.com/entry/%ED%94%84%EB%9E%9C%EC%B0%A8%EC%9D%B4%EC%A6%88-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%A9%94%EB%89%B4-%EC%82%AC%EC%A7%84%EB%A7%8C-%EC%98%AC%EB%A0%B8%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
+      "date": "2026-12-23",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/SEO-GEO-AEO-%ED%82%A4%EC%9B%8C%EB%93%9C%EB%A5%BC-%EB%84%A3%EC%97%88%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "SEO GEO AEO, 키워드를 넣었다고 끝이 아닙니다",
+      "url": "https://designpunch.tistory.com/entry/SEO-GEO-AEO-%ED%82%A4%EC%9B%8C%EB%93%9C%EB%A5%BC-%EB%84%A3%EC%97%88%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
+      "date": "2026-12-03",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EA%B1%B4%EC%B6%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%A4%80%EA%B3%B5-%EC%82%AC%EC%A7%84%EC%9D%84-%EC%98%AC%EB%A0%B8%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "건축 홈페이지 제작, 준공 사진을 올렸다고 끝이 아닙니다",
+      "url": "https://designpunch.tistory.com/entry/%EA%B1%B4%EC%B6%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%A4%80%EA%B3%B5-%EC%82%AC%EC%A7%84%EC%9D%84-%EC%98%AC%EB%A0%B8%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
+      "date": "2026-11-27",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%95%99%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B0%84%ED%8C%90%EC%9D%84-%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%97%90-%EC%98%AE%EA%B8%B4%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "학원 홈페이지 제작, 간판을 온라인에 옮긴다고 끝이 아닙니다",
+      "url": "https://designpunch.tistory.com/entry/%ED%95%99%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B0%84%ED%8C%90%EC%9D%84-%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%97%90-%EC%98%AE%EA%B8%B4%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
+      "date": "2026-11-26",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%EC%95%88-%EC%9E%90%EB%AC%BC%EC%87%A0%EB%A5%BC-%EB%8B%AC%EC%95%98%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "홈페이지 보안, 자물쇠를 달았다고 끝이 아닙니다",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%EC%95%88-%EC%9E%90%EB%AC%BC%EC%87%A0%EB%A5%BC-%EB%8B%AC%EC%95%98%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
+      "date": "2026-11-18",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%A0%9C%EC%A1%B0%EC%97%85%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EC%A0%9C%EC%9E%91-%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%88%98%EC%A3%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8": {
+      "blog": "티스토리",
+      "title": "제조업홈페이지제작, 회사소개가 아니라 수주로 이어지는 사이트",
+      "url": "https://designpunch.tistory.com/entry/%EC%A0%9C%EC%A1%B0%EC%97%85%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EC%A0%9C%EC%9E%91-%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C%EA%B0%80-%EC%95%84%EB%8B%88%EB%9D%BC-%EC%88%98%EC%A3%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8",
+      "date": "2026-11-17",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%98%81%EB%AC%B8%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EC%A0%9C%EC%9E%91-%EB%B2%88%EC%97%AD%EC%9D%B4-%EC%95%84%EB%8B%88%EB%9D%BC-%ED%95%B4%EC%99%B8-%EA%B3%A0%EA%B0%9D%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8": {
+      "blog": "티스토리",
+      "title": "영문홈페이지제작, 번역이 아니라 해외 고객이 이해하는 사이트",
+      "url": "https://designpunch.tistory.com/entry/%EC%98%81%EB%AC%B8%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EC%A0%9C%EC%9E%91-%EB%B2%88%EC%97%AD%EC%9D%B4-%EC%95%84%EB%8B%88%EB%9D%BC-%ED%95%B4%EC%99%B8-%EA%B3%A0%EA%B0%9D%EC%9D%B4-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-%EC%82%AC%EC%9D%B4%ED%8A%B8",
+      "date": "2026-10-08",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%98%91%ED%9A%8C%C2%B7%EB%B9%84%EC%98%81%EB%A6%AC%EB%8B%A8%EC%B2%B4-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%A0%EB%A2%B0%EC%99%80-%EC%B0%B8%EC%97%AC%EB%A5%BC-%EC%9D%B4%EB%81%84%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "협회·비영리단체 홈페이지 제작, 신뢰와 참여를 이끄는 법",
+      "url": "https://designpunch.tistory.com/entry/%ED%98%91%ED%9A%8C%C2%B7%EB%B9%84%EC%98%81%EB%A6%AC%EB%8B%A8%EC%B2%B4-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%A0%EB%A2%B0%EC%99%80-%EC%B0%B8%EC%97%AC%EB%A5%BC-%EC%9D%B4%EB%81%84%EB%8A%94-%EB%B2%95",
+      "date": "2026-08-11",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%8E%9C%EC%85%98%C2%B7%EC%88%99%EB%B0%95%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%98%88%EC%95%BD%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94-%EC%82%AC%EC%A7%84%EC%9D%98-%ED%9E%98": {
+      "blog": "티스토리",
+      "title": "펜션·숙박업 홈페이지 제작, 예약으로 이어지는 사진의 힘",
+      "url": "https://designpunch.tistory.com/entry/%ED%8E%9C%EC%85%98%C2%B7%EC%88%99%EB%B0%95%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%98%88%EC%95%BD%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EB%8A%94-%EC%82%AC%EC%A7%84%EC%9D%98-%ED%9E%98",
+      "date": "2026-08-10",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%95%A0%EA%B2%AC%EC%83%B5%C2%B7%EB%8F%99%EB%AC%BC%EB%B3%91%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B3%B4%ED%98%B8%EC%9E%90-%EB%A7%88%EC%9D%8C%EC%9D%84-%EC%9E%A1%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "애견샵·동물병원 홈페이지 제작, 보호자 마음을 잡는 법",
+      "url": "https://designpunch.tistory.com/entry/%EC%95%A0%EA%B2%AC%EC%83%B5%C2%B7%EB%8F%99%EB%AC%BC%EB%B3%91%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B3%B4%ED%98%B8%EC%9E%90-%EB%A7%88%EC%9D%8C%EC%9D%84-%EC%9E%A1%EB%8A%94-%EB%B2%95",
+      "date": "2026-08-07",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B3%80%ED%98%B8%EC%82%AC%C2%B7%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%A0%EB%A2%B0%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "변호사·법률사무소 홈페이지 제작, 신뢰를 만드는 법",
+      "url": "https://designpunch.tistory.com/entry/%EB%B3%80%ED%98%B8%EC%82%AC%C2%B7%EB%B2%95%EB%A5%A0%EC%82%AC%EB%AC%B4%EC%86%8C-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%A0%EB%A2%B0%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95",
+      "date": "2026-08-06",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4%C2%B7%EA%B1%B4%EC%B6%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%A1%9C-%EC%84%A4%EB%93%9D%ED%95%98%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "인테리어·건축 홈페이지 제작, 포트폴리오로 설득하는 법",
+      "url": "https://designpunch.tistory.com/entry/%EC%9D%B8%ED%85%8C%EB%A6%AC%EC%96%B4%C2%B7%EA%B1%B4%EC%B6%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%EB%A1%9C-%EC%84%A4%EB%93%9D%ED%95%98%EB%8A%94-%EB%B2%95",
+      "date": "2026-08-05",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B7%B0%ED%8B%B0%EC%83%B5%C2%B7%EB%AF%B8%EC%9A%A9%EC%8B%A4-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%98%88%EC%95%BD%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EA%B2%8C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "뷰티샵·미용실 홈페이지 제작, 예약으로 이어지게 만드는 법",
+      "url": "https://designpunch.tistory.com/entry/%EB%B7%B0%ED%8B%B0%EC%83%B5%C2%B7%EB%AF%B8%EC%9A%A9%EC%8B%A4-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%98%88%EC%95%BD%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EA%B2%8C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95",
+      "date": "2026-08-04",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%A0%9C%EC%A1%B0%EC%97%85%C2%B7B2B-%EA%B8%B0%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B5%AC%EB%A7%A4%EB%8B%B4%EB%8B%B9%EC%9E%90%EB%A5%BC-%EC%84%A4%EB%93%9D%ED%95%98%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "제조업·B2B 기업 홈페이지 제작, 구매담당자를 설득하는 법",
+      "url": "https://designpunch.tistory.com/entry/%EC%A0%9C%EC%A1%B0%EC%97%85%C2%B7B2B-%EA%B8%B0%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B5%AC%EB%A7%A4%EB%8B%B4%EB%8B%B9%EC%9E%90%EB%A5%BC-%EC%84%A4%EB%93%9D%ED%95%98%EB%8A%94-%EB%B2%95",
+      "date": "2026-08-03",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%98%88%EC%82%B0-%EC%95%88%EC%97%90%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "소상공인 홈페이지 제작, 예산 안에서 효과적으로 만드는 법",
+      "url": "https://designpunch.tistory.com/entry/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%98%88%EC%82%B0-%EC%95%88%EC%97%90%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B2%95",
+      "date": "2026-07-31",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%AC%B4%EB%A3%8C-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-vs-%EC%9C%A0%EB%A3%8C-%EC%A0%9C%EC%9E%91-%EC%B0%A8%EC%9D%B4-%ED%97%B7%EA%B0%88%EB%A6%AC%EC%A7%80-%EC%95%8A%EA%B2%8C-%EC%A0%95%EB%A6%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "무료 홈페이지 제작 vs 유료 제작 차이, 헷갈리지 않게 정리했습니다",
+      "url": "https://designpunch.tistory.com/entry/%EB%AC%B4%EB%A3%8C-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-vs-%EC%9C%A0%EB%A3%8C-%EC%A0%9C%EC%9E%91-%EC%B0%A8%EC%9D%B4-%ED%97%B7%EA%B0%88%EB%A6%AC%EC%A7%80-%EC%95%8A%EA%B2%8C-%EC%A0%95%EB%A6%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4",
+      "date": "2026-07-30",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%95%99%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%ED%95%99%EB%B6%80%EB%AA%A8-%EB%A7%88%EC%9D%8C%EC%9D%84-%EC%9E%A1%EB%8A%94-%EB%B0%A9%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "학원 홈페이지 제작, 학부모 마음을 잡는 방법",
+      "url": "https://designpunch.tistory.com/entry/%ED%95%99%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%ED%95%99%EB%B6%80%EB%AA%A8-%EB%A7%88%EC%9D%8C%EC%9D%84-%EC%9E%A1%EB%8A%94-%EB%B0%A9%EB%B2%95",
+      "date": "2026-07-29",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B3%91%EC%9B%90%C2%B7%EC%9D%98%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%9D%B4%EA%B2%83%EB%B6%80%ED%84%B0-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "병원·의원 홈페이지 제작, 이것부터 확인하세요",
+      "url": "https://designpunch.tistory.com/entry/%EB%B3%91%EC%9B%90%C2%B7%EC%9D%98%EC%9B%90-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%9D%B4%EA%B2%83%EB%B6%80%ED%84%B0-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94",
+      "date": "2026-07-28",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%98%B8%EC%8A%A4%ED%8C%85-%EC%84%9C%EB%B2%84-%EC%84%A0%ED%83%9D-%EC%9D%B4-%EA%B8%B0%EC%A4%80%EC%9C%BC%EB%A1%9C-%EC%A0%95%ED%95%98%EC%84%B8%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "홈페이지 호스팅 서버 선택, 이 기준으로 정하세요",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%98%B8%EC%8A%A4%ED%8C%85-%EC%84%9C%EB%B2%84-%EC%84%A0%ED%83%9D-%EC%9D%B4-%EA%B8%B0%EC%A4%80%EC%9C%BC%EB%A1%9C-%EC%A0%95%ED%95%98%EC%84%B8%EC%9A%94",
+      "date": "2026-07-27",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%9D%B4%EA%B2%83%EB%B6%80%ED%84%B0-%EC%A0%95%ED%95%98%EA%B3%A0-%EC%8B%9C%EC%9E%91%ED%95%98%EC%84%B8%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "스타트업 홈페이지 제작, 이것부터 정하고 시작하세요",
+      "url": "https://designpunch.tistory.com/entry/%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%9D%B4%EA%B2%83%EB%B6%80%ED%84%B0-%EC%A0%95%ED%95%98%EA%B3%A0-%EC%8B%9C%EC%9E%91%ED%95%98%EC%84%B8%EC%9A%94",
+      "date": "2026-07-24",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1-%EC%B1%84%EB%84%90%C2%B7%EC%B1%97%EB%B4%87-%EC%97%B0%EB%8F%99-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%A4%80%EB%B9%84%ED%95%98%EC%84%B8%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "홈페이지 카카오톡 채널·챗봇 연동, 이렇게 준비하세요",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1-%EC%B1%84%EB%84%90%C2%B7%EC%B1%97%EB%B4%87-%EC%97%B0%EB%8F%99-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%A4%80%EB%B9%84%ED%95%98%EC%84%B8%EC%9A%94",
+      "date": "2026-07-23",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B0%98%EC%9D%91%ED%98%95-vs-%EC%A0%81%EC%9D%91%ED%98%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B0%A8%EC%9D%B4-%ED%97%B7%EA%B0%88%EB%A6%AC%EC%A7%80-%EC%95%8A%EA%B2%8C-%EC%A0%95%EB%A6%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "반응형 vs 적응형 홈페이지 차이, 헷갈리지 않게 정리했습니다",
+      "url": "https://designpunch.tistory.com/entry/%EB%B0%98%EC%9D%91%ED%98%95-vs-%EC%A0%81%EC%9D%91%ED%98%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B0%A8%EC%9D%B4-%ED%97%B7%EA%B0%88%EB%A6%AC%EC%A7%80-%EC%95%8A%EA%B2%8C-%EC%A0%95%EB%A6%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4",
+      "date": "2026-07-22",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%95%ED%95%A0-%EB%95%8C-%EC%8B%A4%EC%88%98%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%B0%A9%EB%B2%95": {
+      "blog": "티스토리",
+      "title": "홈페이지도메인 정할 때 실수하지 않는 방법",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%A0%95%ED%95%A0-%EB%95%8C-%EC%8B%A4%EC%88%98%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EB%B0%A9%EB%B2%95",
+      "date": "2026-07-21",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9A%B4%EC%98%81%EB%B0%A9%EB%B2%95-%EC%98%A4%ED%94%88-%ED%9B%84-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EC%B1%99%EA%B2%A8%EB%8F%84-%EB%8B%AC%EB%9D%BC%EC%A7%91%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "홈페이지 운영방법, 오픈 후 이것만 챙겨도 달라집니다",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9A%B4%EC%98%81%EB%B0%A9%EB%B2%95-%EC%98%A4%ED%94%88-%ED%9B%84-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EC%B1%99%EA%B2%A8%EB%8F%84-%EB%8B%AC%EB%9D%BC%EC%A7%91%EB%8B%88%EB%8B%A4",
+      "date": "2026-07-20",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/2026%EB%85%84-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8A%B8%EB%A0%8C%EB%93%9C-%EC%A7%80%EA%B8%88-%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC-%ED%95%A0-5%EA%B0%80%EC%A7%80": {
+      "blog": "티스토리",
+      "title": "2026년 홈페이지 디자인 트렌드, 지금 주목해야 할 5가지",
+      "url": "https://designpunch.tistory.com/entry/2026%EB%85%84-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8A%B8%EB%A0%8C%EB%93%9C-%EC%A7%80%EA%B8%88-%EC%A3%BC%EB%AA%A9%ED%95%B4%EC%95%BC-%ED%95%A0-5%EA%B0%80%EC%A7%80",
+      "date": "2026-07-16",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%EC%95%88-%EC%82%AC%EC%9E%A5%EB%8B%98%EC%9D%B4-%EA%BC%AD-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-%EA%B8%B0%EB%B3%B8-%EC%83%81%EC%8B%9D-4%EA%B0%80%EC%A7%80": {
+      "blog": "티스토리",
+      "title": "홈페이지 보안, 사장님이 꼭 알아야 할 기본 상식 4가지",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%B4%EC%95%88-%EC%82%AC%EC%9E%A5%EB%8B%98%EC%9D%B4-%EA%BC%AD-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-%EA%B8%B0%EB%B3%B8-%EC%83%81%EC%8B%9D-4%EA%B0%80%EC%A7%80",
+      "date": "2026-07-15",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B8%B0%ED%9A%8D-%EC%A0%9C%EC%9E%91-%EC%A0%84%EC%97%90-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EC%A0%95%EB%A6%AC%ED%95%B4%EB%8F%84-%EC%A0%88%EB%B0%98%EC%9D%80-%EB%90%A9%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "홈페이지 기획, 제작 전에 이것만 정리해도 절반은 됩니다",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B8%B0%ED%9A%8D-%EC%A0%9C%EC%9E%91-%EC%A0%84%EC%97%90-%EC%9D%B4%EA%B2%83%EB%A7%8C-%EC%A0%95%EB%A6%AC%ED%95%B4%EB%8F%84-%EC%A0%88%EB%B0%98%EC%9D%80-%EB%90%A9%EB%8B%88%EB%8B%A4",
+      "date": "2026-07-14",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%87%BC%ED%95%91%EB%AA%B0-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%B0%A8%EC%9D%B4%EA%B0%80-%EB%82%98%EB%8A%94%EC%A7%80-%EC%A0%95%EB%A6%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "쇼핑몰 제작 비용, 왜 이렇게 차이가 나는지 정리했습니다",
+      "url": "https://designpunch.tistory.com/entry/%EC%87%BC%ED%95%91%EB%AA%B0-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9-%EC%99%9C-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%B0%A8%EC%9D%B4%EA%B0%80-%EB%82%98%EB%8A%94%EC%A7%80-%EC%A0%95%EB%A6%AC%ED%96%88%EC%8A%B5%EB%8B%88%EB%8B%A4",
+      "date": "2026-07-13",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%9C%EC%9E%91-%EC%A0%84%EC%97%90-%EC%95%8C%EC%95%84%EB%91%90%EB%A9%B4-%EC%A2%8B%EC%9D%80-%EA%B2%83%EB%93%A4": {
+      "blog": "티스토리",
+      "title": "중소기업 홈페이지 제작, 시작 전에 알아두면 좋은 것들",
+      "url": "https://designpunch.tistory.com/entry/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%9C%EC%9E%91-%EC%A0%84%EC%97%90-%EC%95%8C%EC%95%84%EB%91%90%EB%A9%B4-%EC%A2%8B%EC%9D%80-%EA%B2%83%EB%93%A4",
+      "date": "2026-07-10",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9-%EC%99%9C-%EC%97%85%EC%B2%B4%EB%A7%88%EB%8B%A4-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%8B%A4%EB%A5%B8%EA%B0%80%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "홈페이지 제작 비용, 왜 업체마다 이렇게 다른가요",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9-%EC%99%9C-%EC%97%85%EC%B2%B4%EB%A7%88%EB%8B%A4-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EB%8B%A4%EB%A5%B8%EA%B0%80%EC%9A%94",
+      "date": "2026-07-07",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98-%EC%99%9C-%ED%95%84%EC%9A%94%ED%95%9C%EC%A7%80-%EB%AA%B0%EB%9E%90%EB%8B%A4%EA%B0%80-%EC%83%9D%EA%B8%B0%EB%8A%94-%EC%9D%BC%EB%93%A4": {
+      "blog": "티스토리",
+      "title": "홈페이지 유지보수, 왜 필요한지 몰랐다가 생기는 일들",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98-%EC%99%9C-%ED%95%84%EC%9A%94%ED%95%9C%EC%A7%80-%EB%AA%B0%EB%9E%90%EB%8B%A4%EA%B0%80-%EC%83%9D%EA%B8%B0%EB%8A%94-%EC%9D%BC%EB%93%A4",
+      "date": "2026-07-06",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%97%85%EC%B2%B4-%EC%84%A0%ED%83%9D-%ED%9B%84%ED%9A%8C%ED%95%98%EC%A7%80-%EC%95%8A%EC%9C%BC%EB%A0%A4%EB%A9%B4-%EC%9D%B4%EA%B2%83%EB%A7%8C-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "홈페이지 제작 업체 선택, 후회하지 않으려면 이것만 확인하세요",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%97%85%EC%B2%B4-%EC%84%A0%ED%83%9D-%ED%9B%84%ED%9A%8C%ED%95%98%EC%A7%80-%EC%95%8A%EC%9C%BC%EB%A0%A4%EB%A9%B4-%EC%9D%B4%EA%B2%83%EB%A7%8C-%ED%99%95%EC%9D%B8%ED%95%98%EC%84%B8%EC%9A%94",
+      "date": "2026-07-03",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%9E%9C%EB%94%A9%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B4%91%EA%B3%A0-%EC%A0%84%EC%97%90-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-3%EA%B0%80%EC%A7%80": {
+      "blog": "티스토리",
+      "title": "랜딩페이지 제작, 광고 전에 먼저 확인해야 할 3가지",
+      "url": "https://designpunch.tistory.com/entry/%EB%9E%9C%EB%94%A9%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B4%91%EA%B3%A0-%EC%A0%84%EC%97%90-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-3%EA%B0%80%EC%A7%80",
+      "date": "2026-07-02",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B0%98%EC%9D%91%ED%98%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%99%9C-%EC%A7%80%EA%B8%88%EC%9D%80-%EC%84%A0%ED%83%9D%EC%9D%B4-%EC%95%84%EB%8B%8C-%EA%B8%B0%EB%B3%B8%EC%9D%B8%EA%B0%80%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "반응형 홈페이지 제작, 왜 지금은 선택이 아닌 기본인가요",
+      "url": "https://designpunch.tistory.com/entry/%EB%B0%98%EC%9D%91%ED%98%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%99%9C-%EC%A7%80%EA%B8%88%EC%9D%80-%EC%84%A0%ED%83%9D%EC%9D%B4-%EC%95%84%EB%8B%8C-%EA%B8%B0%EB%B3%B8%EC%9D%B8%EA%B0%80%EC%9A%94",
+      "date": "2026-07-01",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B8%B0%EA%B0%84-%EC%99%9C-%EC%97%85%EC%B2%B4%EB%A7%88%EB%8B%A4-%EB%8B%A4%EB%A5%B8%EA%B0%80%EC%9A%94": {
+      "blog": "티스토리",
+      "title": "홈페이지 제작 기간, 왜 업체마다 다른가요",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EA%B8%B0%EA%B0%84-%EC%99%9C-%EC%97%85%EC%B2%B4%EB%A7%88%EB%8B%A4-%EB%8B%A4%EB%A5%B8%EA%B0%80%EC%9A%94",
+      "date": "2026-06-29",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%B9%B4%ED%8E%9824-%EC%87%BC%ED%95%91%EB%AA%B0-%EC%A0%9C%EC%9E%91-%EC%8B%9C%EC%9E%91-%EC%A0%84%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-3%EA%B0%80%EC%A7%80": {
+      "blog": "티스토리",
+      "title": "카페24 쇼핑몰 제작, 시작 전에 확인해야 할 3가지",
+      "url": "https://designpunch.tistory.com/entry/%EC%B9%B4%ED%8E%9824-%EC%87%BC%ED%95%91%EB%AA%B0-%EC%A0%9C%EC%9E%91-%EC%8B%9C%EC%9E%91-%EC%A0%84%EC%97%90-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-3%EA%B0%80%EC%A7%80",
+      "date": "2026-06-19",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%A0%9C%EC%9E%91-%EC%A0%84%EC%97%90-%EB%B0%98%EB%93%9C%EC%8B%9C-%EC%A0%95%ED%95%B4%EC%95%BC-%ED%95%A0-4%EA%B0%80%EC%A7%80-%E2%80%94-%EC%97%90%EC%9D%B4%EC%A0%84%EC%8B%9C-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C": {
+      "blog": "티스토리",
+      "title": "웹사이트 제작 전에 반드시 정해야 할 4가지 — 에이전시 실무 가이드",
+      "url": "https://designpunch.tistory.com/entry/%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%A0%9C%EC%9E%91-%EC%A0%84%EC%97%90-%EB%B0%98%EB%93%9C%EC%8B%9C-%EC%A0%95%ED%95%B4%EC%95%BC-%ED%95%A0-4%EA%B0%80%EC%A7%80-%E2%80%94-%EC%97%90%EC%9D%B4%EC%A0%84%EC%8B%9C-%EC%8B%A4%EB%AC%B4-%EA%B0%80%EC%9D%B4%EB%93%9C",
+      "date": "2026-06-18",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%9C-SEO-%EC%B2%98%EC%9D%8C%EB%B6%80%ED%84%B0-%EC%B1%99%EA%B2%A8%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%95%B5%EC%8B%AC-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8": {
+      "blog": "티스토리",
+      "title": "홈페이지 제작 시 SEO, 처음부터 챙겨야 하는 이유와 핵심 체크리스트",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%8B%9C-SEO-%EC%B2%98%EC%9D%8C%EB%B6%80%ED%84%B0-%EC%B1%99%EA%B2%A8%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%95%B5%EC%8B%AC-%EC%B2%B4%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8",
+      "date": "2026-06-17",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A6%AC%EB%89%B4%EC%96%BC-%EC%A7%80%EA%B8%88-%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EC%A7%80-%ED%8C%90%EB%8B%A8%ED%95%98%EB%8A%94-5%EA%B0%80%EC%A7%80-%EC%8B%A0%ED%98%B8": {
+      "blog": "티스토리",
+      "title": "홈페이지 리뉴얼, 지금 해야 하는지 판단하는 5가지 신호",
+      "url": "https://designpunch.tistory.com/entry/%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A6%AC%EB%89%B4%EC%96%BC-%EC%A7%80%EA%B8%88-%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EC%A7%80-%ED%8C%90%EB%8B%A8%ED%95%98%EB%8A%94-5%EA%B0%80%EC%A7%80-%EC%8B%A0%ED%98%B8",
+      "date": "2026-06-16",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EA%B8%B0%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%97%85%EC%B2%B4-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80": {
+      "blog": "티스토리",
+      "title": "기업 홈페이지 제작, 비용보다 먼저 확인해야 할 업체 선택 기준",
+      "url": "https://designpunch.tistory.com/entry/%EA%B8%B0%EC%97%85-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-%EC%97%85%EC%B2%B4-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80",
+      "date": "2026-06-15",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B0%94%EC%9A%B0%EC%B2%98-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90%EB%B0%9B%EA%B3%A0-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC": {
+      "blog": "티스토리",
+      "title": "바우처 홈페이지 제작, 정부 지원받고 만드는 방법 총정리",
+      "url": "https://designpunch.tistory.com/entry/%EB%B0%94%EC%9A%B0%EC%B2%98-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EC%A0%95%EB%B6%80-%EC%A7%80%EC%9B%90%EB%B0%9B%EA%B3%A0-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC",
+      "date": "2026-06-11",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%A7%9E%EC%B6%A4%ED%98%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-3%EA%B0%80%EC%A7%80": {
+      "blog": "티스토리",
+      "title": "맞춤형 홈페이지 제작, 비용보다 먼저 확인해야 할 3가지",
+      "url": "https://designpunch.tistory.com/entry/%EB%A7%9E%EC%B6%A4%ED%98%95-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%B9%84%EC%9A%A9%EB%B3%B4%EB%8B%A4-%EB%A8%BC%EC%A0%80-%ED%99%95%EC%9D%B8%ED%95%B4%EC%95%BC-%ED%95%A0-3%EA%B0%80%EC%A7%80",
+      "date": "2026-06-10",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-28",
+          "views": 0,
+          "users": 0
         }
       ]
     }
   },
   "snapshots": [
-    {
-      "checked": "2026-09-29",
-      "overall": {
-        "total": 110,
-        "visited": 13,
-        "users": 22,
-        "views": 29
-      },
-      "blogs": {
-        "인블로그": {
-          "total": 75,
-          "visited": 13,
-          "users": 22,
-          "views": 29
-        },
-        "티스토리": {
-          "total": 35,
-          "visited": 0,
-          "users": 0,
-          "views": 0
-        }
-      }
-    },
     {
       "checked": "2026-09-30",
       "overall": {
@@ -38610,6 +39262,29 @@
           "visited": 47,
           "users": 69,
           "views": 71
+        }
+      }
+    },
+    {
+      "checked": "2026-12-28",
+      "overall": {
+        "total": 126,
+        "visited": 52,
+        "users": 77,
+        "views": 79
+      },
+      "blogs": {
+        "인블로그": {
+          "total": 84,
+          "visited": 52,
+          "users": 77,
+          "views": 79
+        },
+        "티스토리": {
+          "total": 42,
+          "visited": 0,
+          "users": 0,
+          "views": 0
         }
       }
     }
