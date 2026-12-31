@@ -1,5 +1,20 @@
 {
   "posts": {
+    "인블로그|https://blog.designpunch.co.kr/real-estate-website-launch": {
+      "blog": "인블로그",
+      "title": "분양 홈페이지 제작, 오픈 전에 정해야 할 5가지",
+      "url": "https://blog.designpunch.co.kr/real-estate-website-launch",
+      "date": "2026-12-30",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
+        }
+      ]
+    },
     "인블로그|https://blog.designpunch.co.kr/inventory-management-software-signs": {
       "blog": "인블로그",
       "title": "엑셀 재고관리의 한계, 재고관리 프로그램으로 넘어가야 할 신호 5가지",
@@ -40,6 +55,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -145,6 +165,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -285,6 +310,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 4,
+          "users": 4
+        },
+        {
+          "checked": "2026-12-31",
           "views": 4,
           "users": 4
         }
@@ -495,6 +525,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -745,6 +780,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -1025,6 +1065,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -1347,6 +1392,11 @@
           "checked": "2026-12-30",
           "views": 1,
           "users": 1
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 1,
+          "users": 1
         }
       ]
     },
@@ -1355,7 +1405,7 @@
       "title": "쇼핑몰 제작, 카페24 템플릿으로 시작할까 자사몰로 구축할까?",
       "url": "https://blog.designpunch.co.kr/cafe24-vs-custom-store",
       "date": "2026-10-16",
-      "views": 2,
+      "views": 1,
       "users": 2,
       "history": [
         {
@@ -1732,6 +1782,11 @@
           "checked": "2026-12-30",
           "views": 2,
           "users": 2
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 1,
+          "users": 2
         }
       ]
     },
@@ -1743,11 +1798,6 @@
       "views": 0,
       "users": 0,
       "history": [
-        {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
         {
           "checked": "2026-10-03",
           "views": 1,
@@ -2190,6 +2240,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -2204,11 +2259,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -2650,6 +2700,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -2664,11 +2719,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -3110,6 +3160,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -3124,11 +3179,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -3570,6 +3620,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -3584,11 +3639,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -4032,6 +4082,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -4043,11 +4098,6 @@
       "views": 11,
       "users": 11,
       "history": [
-        {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-10-03",
           "views": 0,
@@ -4492,6 +4542,11 @@
           "checked": "2026-12-30",
           "views": 11,
           "users": 11
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 11,
+          "users": 11
         }
       ]
     },
@@ -4503,11 +4558,6 @@
       "views": 0,
       "users": 0,
       "history": [
-        {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-10-03",
           "views": 0,
@@ -4950,6 +5000,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -4964,11 +5019,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 2,
-          "users": 2
-        },
-        {
           "checked": "2026-10-03",
           "views": 2,
           "users": 2
@@ -5410,6 +5460,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -5424,11 +5479,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -5870,6 +5920,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -5884,11 +5939,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -6330,6 +6380,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -6344,11 +6399,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -6790,6 +6840,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -6804,11 +6859,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -7250,6 +7300,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -7264,11 +7319,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 3,
-          "users": 3
-        },
-        {
           "checked": "2026-10-03",
           "views": 3,
           "users": 3
@@ -7710,6 +7760,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -7720,14 +7775,9 @@
       "title": "프랜차이즈 남월 홈페이지 제작 사례",
       "url": "https://blog.designpunch.co.kr/namviet",
       "date": "2026-04-30",
-      "views": 2,
-      "users": 2,
+      "views": 3,
+      "users": 3,
       "history": [
-        {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
         {
           "checked": "2026-10-03",
           "views": 0,
@@ -8172,6 +8222,11 @@
           "checked": "2026-12-30",
           "views": 2,
           "users": 2
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 3,
+          "users": 3
         }
       ]
     },
@@ -8184,11 +8239,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 3,
-          "users": 2
-        },
-        {
           "checked": "2026-10-03",
           "views": 3,
           "users": 2
@@ -8630,6 +8680,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -8644,11 +8699,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -9090,6 +9140,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -9104,11 +9159,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -9550,6 +9600,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -9564,11 +9619,6 @@
       "users": 6,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -10010,6 +10060,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 9,
+          "users": 6
+        },
+        {
+          "checked": "2026-12-31",
           "views": 9,
           "users": 6
         }
@@ -10024,11 +10079,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -10470,6 +10520,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -10484,11 +10539,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -10930,6 +10980,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -10944,11 +10999,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -11390,6 +11440,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -11404,11 +11459,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -11850,6 +11900,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -11864,11 +11919,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -12310,6 +12360,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -12324,11 +12379,6 @@
       "users": 4,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -12770,6 +12820,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 4,
+          "users": 4
+        },
+        {
+          "checked": "2026-12-31",
           "views": 4,
           "users": 4
         }
@@ -12784,11 +12839,6 @@
       "users": 3,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 2,
-          "users": 2
-        },
-        {
           "checked": "2026-10-03",
           "views": 2,
           "users": 2
@@ -13230,6 +13280,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 3,
+          "users": 3
+        },
+        {
+          "checked": "2026-12-31",
           "views": 3,
           "users": 3
         }
@@ -13240,14 +13295,9 @@
       "title": "기업 홈페이지 제작 사례 제일종합관리",
       "url": "https://blog.designpunch.co.kr/cheilfms",
       "date": "2026-03-14",
-      "views": 3,
-      "users": 3,
+      "views": 4,
+      "users": 4,
       "history": [
-        {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
         {
           "checked": "2026-10-03",
           "views": 1,
@@ -13692,6 +13742,11 @@
           "checked": "2026-12-30",
           "views": 3,
           "users": 3
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 4,
+          "users": 4
         }
       ]
     },
@@ -13704,11 +13759,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -14150,6 +14200,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -14164,11 +14219,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -14610,6 +14660,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -14624,11 +14679,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -15070,6 +15120,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -15084,11 +15139,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -15530,6 +15580,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -15544,11 +15599,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -15990,6 +16040,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -16004,11 +16059,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -16450,6 +16500,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -16464,11 +16519,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -16910,6 +16960,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -16924,11 +16979,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -17370,6 +17420,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -17384,11 +17439,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -17830,6 +17880,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -17844,11 +17899,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -18290,6 +18340,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -18304,11 +18359,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -18750,6 +18800,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -18764,11 +18819,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -19210,6 +19260,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -19224,11 +19279,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -19670,6 +19720,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -19684,11 +19739,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -20130,6 +20180,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -20144,11 +20199,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -20590,6 +20640,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -20604,11 +20659,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -21050,6 +21100,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -21064,11 +21119,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -21510,6 +21560,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -21524,11 +21579,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -21970,6 +22020,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -21984,11 +22039,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -22430,6 +22480,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -22444,11 +22499,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -22890,6 +22940,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -22904,11 +22959,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -23350,6 +23400,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -23364,11 +23419,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -23810,6 +23860,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -23824,11 +23879,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -24270,6 +24320,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -24284,11 +24339,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 1,
-          "users": 1
-        },
-        {
           "checked": "2026-10-03",
           "views": 1,
           "users": 1
@@ -24730,6 +24780,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -24744,11 +24799,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -25190,6 +25240,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -25204,11 +25259,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -25650,6 +25700,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -25664,11 +25719,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -26110,6 +26160,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -26124,11 +26179,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -26570,6 +26620,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -26584,11 +26639,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -27030,6 +27080,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -27044,11 +27099,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -27490,6 +27540,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -27504,11 +27559,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -27950,6 +28000,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -27964,11 +28019,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -28410,6 +28460,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -28424,11 +28479,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -28870,6 +28920,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -28884,11 +28939,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -29330,6 +29380,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -29344,11 +29399,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -29790,6 +29840,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -29804,11 +29859,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -30250,6 +30300,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -30264,11 +30319,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -30710,6 +30760,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -30724,11 +30779,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -31170,6 +31220,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -31184,11 +31239,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -31630,6 +31680,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -31644,11 +31699,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -32090,6 +32140,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -32104,11 +32159,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -32550,6 +32600,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -32564,11 +32619,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -33010,6 +33060,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -33024,11 +33079,6 @@
       "users": 0,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -33470,6 +33520,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -33484,11 +33539,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -33930,6 +33980,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 2,
+          "users": 2
+        },
+        {
+          "checked": "2026-12-31",
           "views": 2,
           "users": 2
         }
@@ -33944,11 +33999,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -34390,6 +34440,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -34404,11 +34459,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -34850,6 +34900,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -34864,11 +34919,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -35310,6 +35360,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -35324,11 +35379,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -35770,6 +35820,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -35784,11 +35839,6 @@
       "users": 1,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -36230,6 +36280,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 1,
+          "users": 1
+        },
+        {
+          "checked": "2026-12-31",
           "views": 1,
           "users": 1
         }
@@ -36244,11 +36299,6 @@
       "users": 2,
       "history": [
         {
-          "checked": "2026-10-02",
-          "views": 0,
-          "users": 0
-        },
-        {
           "checked": "2026-10-03",
           "views": 0,
           "users": 0
@@ -36692,6 +36742,26 @@
           "checked": "2026-12-30",
           "views": 2,
           "users": 2
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 2,
+          "users": 2
+        }
+      ]
+    },
+    "티스토리|https://designpunch.tistory.com/entry/%EB%B6%80%EB%8F%99%EC%82%B0-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%A7%A4%EB%AC%BC-%EC%82%AC%EC%A7%84%EB%A7%8C-%EC%98%AC%EB%A0%B8%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4": {
+      "blog": "티스토리",
+      "title": "부동산 홈페이지 제작, 매물 사진만 올렸다고 끝이 아닙니다",
+      "url": "https://designpunch.tistory.com/entry/%EB%B6%80%EB%8F%99%EC%82%B0-%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%9E%91-%EB%A7%A4%EB%AC%BC-%EC%82%AC%EC%A7%84%EB%A7%8C-%EC%98%AC%EB%A0%B8%EB%8B%A4%EA%B3%A0-%EB%81%9D%EC%9D%B4-%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4",
+      "date": "2026-12-30",
+      "views": 0,
+      "users": 0,
+      "history": [
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -36715,6 +36785,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -36742,6 +36817,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -36765,6 +36845,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -36792,6 +36877,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -36815,6 +36905,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -36842,6 +36937,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -36865,6 +36965,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -36892,6 +36997,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -36915,6 +37025,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -36942,6 +37057,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -36965,6 +37085,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -36992,6 +37117,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37015,6 +37145,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37042,6 +37177,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37065,6 +37205,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37092,6 +37237,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37115,6 +37265,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37142,6 +37297,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37165,6 +37325,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37192,6 +37357,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37215,6 +37385,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37242,6 +37417,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37265,6 +37445,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37292,6 +37477,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37315,6 +37505,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37342,6 +37537,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37365,6 +37565,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37392,6 +37597,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37415,6 +37625,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37442,6 +37657,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37465,6 +37685,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37492,6 +37717,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37515,6 +37745,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37542,6 +37777,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37565,6 +37805,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37592,6 +37837,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37615,6 +37865,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37642,6 +37897,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37665,6 +37925,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37692,6 +37957,11 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     },
@@ -37715,6 +37985,11 @@
         },
         {
           "checked": "2026-12-30",
+          "views": 0,
+          "users": 0
+        },
+        {
+          "checked": "2026-12-31",
           "views": 0,
           "users": 0
         }
@@ -37742,34 +38017,16 @@
           "checked": "2026-12-30",
           "views": 0,
           "users": 0
+        },
+        {
+          "checked": "2026-12-31",
+          "views": 0,
+          "users": 0
         }
       ]
     }
   },
   "snapshots": [
-    {
-      "checked": "2026-10-02",
-      "overall": {
-        "total": 111,
-        "visited": 13,
-        "users": 18,
-        "views": 19
-      },
-      "blogs": {
-        "인블로그": {
-          "total": 76,
-          "visited": 13,
-          "users": 18,
-          "views": 19
-        },
-        "티스토리": {
-          "total": 35,
-          "visited": 0,
-          "users": 0,
-          "views": 0
-        }
-      }
-    },
     {
       "checked": "2026-10-03",
       "overall": {
@@ -39787,6 +40044,29 @@
         },
         "티스토리": {
           "total": 42,
+          "visited": 0,
+          "users": 0,
+          "views": 0
+        }
+      }
+    },
+    {
+      "checked": "2026-12-31",
+      "overall": {
+        "total": 128,
+        "visited": 57,
+        "users": 102,
+        "views": 104
+      },
+      "blogs": {
+        "인블로그": {
+          "total": 85,
+          "visited": 57,
+          "users": 102,
+          "views": 104
+        },
+        "티스토리": {
+          "total": 43,
           "visited": 0,
           "users": 0,
           "views": 0
